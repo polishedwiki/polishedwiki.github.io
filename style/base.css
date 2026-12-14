@@ -19,6 +19,11 @@ footer {
 }
 
 /* Base divs */
+.sheet-icon {
+    display: inline-block;
+    background-image: url(https://play.pokemonshowdown.com/sprites/pokemonicons-sheet.png);
+    background-repeat: no-repeat;
+}
 #site-header {
     margin-bottom: 1%;
 }
