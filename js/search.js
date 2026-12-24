@@ -43,22 +43,22 @@ function querySearch() {
         showDropdown();
         // grab category matches
         var dexMatches = searchData.dexlist.filter(function(x) {
-            return x[0].startsWith(input);
+            return x[0].includes(input);
         });
         var moveMatches = searchData.movelist.filter(function(x) {
-            return x[0].startsWith(input);
+            return x[0].includes(input);
         });
         var abilityMatches = searchData.abilitylist.filter(function(x) {
-            return x[0].startsWith(input);
+            return x[0].includes(input);
         });
         var itemMatches = searchData.itemlist.filter(function(x) {
-            return x[0].startsWith(input);
+            return x[0].includes(input);
         });
         var tierMatches = searchData.tierlist.filter(function(x) {
-            return x.toLowerCase().startsWith(input);
+            return x.toLowerCase().includes(input);
         });
         var typeMatches = searchData.typelist.filter(function(x) {
-            return x.toLowerCase().startsWith(input);
+            return x.toLowerCase().includes(input);
         });
         // insert match links
         if(dexMatches.length > 0) {
